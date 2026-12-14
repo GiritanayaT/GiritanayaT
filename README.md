@@ -13,7 +13,7 @@ I'm a Master's student in Software Engineering at **Blekinge Institute of Techno
 
 #### 📫 Reach Me
 - **Email:** tgiritanaya@gmail.com
-- **LinkedIn:** www.linkedin.com/in/giritanaya-thadi-b2582a345
+- **LinkedIn:** www.linkedin.com/in/tgiritanaya
 <!--
 **GiritanayaT/GiritanayaT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
